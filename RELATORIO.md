@@ -1,64 +1,33 @@
-# Relatório
-
-> [!CAUTION]
->
-> - Você <ins>**não**</ins> **pode utilizar ferramentas de IA para escrever este relatório**.
+# Relatório — O peso das avaliações na aprovação dos jogos da Steam
 
 ## Identificação
 
-- **Nome**: <mark>`<preencher>`</mark>
-- **Cartão UFRGS:** <mark>`<preencher>`</mark>
+- **Nome:** Luan dos Santos Rodrigues 
+- **Cartão UFRGS:** 00220594
 
 ## Dados utilizados
 
-> [!IMPORTANT]
->
-> - Os dados utilizados devem ser informados como **links** para as fontes originais.
-> - Se houver mais de um conjunto de dados, liste todos separadamente.
-> - Para cada conjunto de dados, inclua também uma **descrição curta** explicando os dados.
-
-1. **Dataset 1**: <mark>`<link>`</mark>
-    * **Descrição curta**: <mark>`<preencher>`</mark>
-2. **Dataset 2**: <mark>`<link>`</mark>
-    * **Descrição curta**: <mark>`<preencher>`</mark>
-3. ...
+1. **[Steam Store Games](https://www.kaggle.com/datasets/nikdavis/steam-store-games/versions/3)** (05/2019) : Uma base de dados de jogos na plataforma Steam, que categoriza cada jogo com seus identificadores, preços (em libras) e contagens de avaliações positivas e negativas. 
 
 ## Código-fonte da visualização
 
-> [!IMPORTANT]
->
-> - Indique abaixo onde está, dentro deste repositório, o código-fonte usado para gerar a visualização.
-
-- **Arquivo principal**: <mark>`<preencher>`</mark>
-- **Arquivos complementares (se houver)**: <mark>`<preencher>`</mark>
+O arquivo principal da aplicação é [`src/main.cpp`](src/main.cpp). Os demais arquivos de código-fonte estão no diretório [`src/`](src/).
 
 ## Imagem da visualização gerada
 
-> [!IMPORTANT]
->
-> - Insira aqui uma imagem da visualização criada por você. Troque `imagem-da-visualizacao.png` pelo caminho correto do arquivo no repositório. 
-> - Se você criou alguma visualização interativa, então descreva aqui como acessá-la. Por exemplo, se for uma página HTML, coloque o link, ou se for uma visualização 3D, descreva como compilar e executar o código. 
-
-<mark>`<preencher abaixo>`</mark>
-
-![Visualização resultante](imagem-da-visualizacao.png)
+![Gráfico de pontos ligados que compara as taxas de aprovação por jogo e por avaliação em cinco faixas de preço na Steam](resultados/aprovacao-steam.png)
 
 ## Descrição da visualização
 
 ### Legenda (*caption*)
 
-> [!IMPORTANT]
->
-> - Escreva um texto curto explicando como interpretar a visualização. Descreva os elementos visuais, eixos, cores, símbolos ou interações relevantes.
-> - Este texto seria a legenda (*caption*) que acompanharia a figura em uma publicação, por exemplo.
+Cada linha na visualização representa uma faixa de preço (em libras). O eixo horizontal representa o índice de aprovação (entre 60% e 100%).
+O círculo azul representa a média das taxas de aprovação dos jogos daquela faixa, com cada título tendo o mesmo peso.
+O losango laranja representa a proporção de avaliações positivas entre todas as avaliações da faixa, ou seja, cada avaliação possui o mesmo peso.
+O segmento liga as duas taxas para melhor visualização, e a coluna **Dif.** mostra a taxa por avaliação menos a taxa por jogo em pontos percentuais. O fundo verde destaca a maior diferença absoluta, e as duas últimas colunas informam quantos jogos e avaliações foram considerados em cada faixa.
 
-<mark>`<preencher>`</mark>
 
 ### Conclusão demonstrada pela visualização
 
-> [!IMPORTANT]
->
-> - Escreva uma conclusão curta sobre os dados com base na visualização.
-> - Explique qual insight, padrão ou tendência pode ser observado.
-
-<mark>`<preencher>`</mark>
+A faixa de **£15 a menos de £30** lidera quando cada jogo tem o mesmo peso (75,5%), mas quando cada *avaliação* tem o mesmo peso, a liderança passa para a faixa de **£5 a menos de £15** (87,8%).
+Isso mostra que o volume de avaliações muda tanto a taxa quanto a faixa que aparece em primeiro lugar. A faixa com maior proporção de avaliações positivas não é necessariamente a faixa em que os jogos possuem a maior taxa de aprovação média.

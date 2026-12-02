@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" width="1200" height="690"
+     role="img" aria-labelledby="title description" xml:lang="pt-BR">
+<title id="title">Quanto muda a aprovação na Steam quando cada avaliação tem o mesmo peso?</title>
+<desc id="description">Gráfico de pontos ligados em cinco faixas de preço em libras. Círculos mostram
+a média das taxas de aprovação dos jogos. Losangos mostram a proporção de avaliações positivas
+entre todas as avaliações de cada faixa. À direita estão a diferença e os totais.</desc>
+<style>
+  text { font-family: 'DejaVu Sans', Arial, sans-serif; fill: #152638; }
+  .eyebrow { fill: #006452; font-size: 14px; font-weight: bold; letter-spacing: 2px; }
+  .title { font-size: 42px; font-weight: bold; letter-spacing: -1px; }
+  .subtitle { font-size: 18px; fill: #40566b; }
+  .legend { font-size: 15px; font-weight: bold; }
+  .legend-note { font-size: 14px; fill: #40566b; }
+  .heading { font-size: 14px; font-weight: bold; fill: #40566b; }
+  .band { font-size: 16px; font-weight: bold; }
+  .value { font-size: 13px; font-weight: bold; }
+  .count { font-size: 16px; }
+  .axis, .note { font-size: 13px; fill: #40566b; }
+  .middle { text-anchor: middle; }
+  .end { text-anchor: end; }
+  .game { fill: #214e8f; }
+  .review { fill: #9b420c; }
+  .marker { stroke: white; stroke-width: 1.25; }
+  .grid { stroke: #dae3ec; }
+  .rule { stroke: #d2dde7; }
+  .range { stroke: #7d8ea0; stroke-width: 3; stroke-linecap: round; }
+  .gap { fill: #164c40; font-size: 16px; font-weight: bold; }
+</style>
+<rect width="1200" height="690" fill="#f1f5fa"/>
+<rect x="48" y="28" width="24" height="4" rx="2" fill="#007561"/>
+<rect x="48" y="190" width="1104" height="415" rx="15" fill="white" stroke="#d2dde7"/>
+<text x="82" y="35" class="eyebrow">STEAM  /  MAIO DE 2019</text>
+<text x="48" y="87" class="title">O peso das avaliações na aprovação dos jogos</text>
+<text x="48" y="121" class="subtitle">Duas formas de medir aprovação por faixa de preço  •  27.075 jogos  •  32.803.682 avaliações</text>
+<circle cx="55" cy="158" r="5.5" class="game marker"/>
+<text x="69" y="163" class="legend game">Por jogo</text>
+<text x="146" y="163" class="legend-note">Média das taxas de aprovação dos jogos</text>
+<path d="M 515 151 l 7 7 -7 7 -7 -7 Z" class="review marker"/>
+<text x="530" y="163" class="legend review">Por avaliação</text>
+<text x="651" y="163" class="legend-note">Percentual positivo no total de avaliações</text>
+<text x="72" y="229" class="heading">PREÇO REGISTRADO</text>
+<text x="305" y="229" class="heading">APROVAÇÃO (%)</text>
+<text x="881" y="229" class="heading middle">DIF. (p.p.)</text>
+<text x="1011" y="229" class="heading end">JOGOS</text>
+<text x="1131" y="229" class="heading end">AVALIAÇÕES</text>
+<rect x="61" y="372" width="1078" height="55" rx="8" fill="#e7f5ef"/>
+<line x1="305" y1="252" x2="305" y2="547" class="grid"/>
+<text x="305" y="578" class="axis middle">60</text>
+<line x1="427.5" y1="252" x2="427.5" y2="547" class="grid"/>
+<text x="427.5" y="578" class="axis middle">70</text>
+<line x1="550" y1="252" x2="550" y2="547" class="grid"/>
+<text x="550" y="578" class="axis middle">80</text>
+<line x1="672.5" y1="252" x2="672.5" y2="547" class="grid"/>
+<text x="672.5" y="578" class="axis middle">90</text>
+<line x1="795" y1="252" x2="795" y2="547" class="grid"/>
+<text x="795" y="578" class="axis middle">100</text>
+<line x1="72" y1="252" x2="1131" y2="252" class="rule"/>
+<text x="72" y="286" class="band">£0</text>
+<text x="1011" y="286" class="count end">2.560</text>
+<text x="1131" y="286" class="count end">9.460.651</text>
+<line x1="450.848" y1="274" x2="586.114" y2="288" class="range"/>
+<circle cx="450.848" cy="274" r="5.5" class="game marker"/>
+<path d="M 586.114 281 l 7 7 -7 7 -7 -7 Z" class="review marker"/>
+<text x="450.848" y="264" class="value middle game">71,9</text>
+<text x="586.114" y="307" class="value middle review">82,9</text>
+<text x="881" y="286" class="gap middle">+11,0</text>
+<line x1="72" y1="311" x2="1131" y2="311" class="rule"/>
+<text x="72" y="345" class="band">Mais de £0 a &lt; £5</text>
+<text x="1011" y="345" class="count end">13.286</text>
+<text x="1131" y="345" class="count end">2.369.615</text>
+<line x1="408.331" y1="333" x2="557.129" y2="347" class="range"/>
+<circle cx="408.331" cy="333" r="5.5" class="game marker"/>
+<path d="M 557.129 340 l 7 7 -7 7 -7 -7 Z" class="review marker"/>
+<text x="408.331" y="323" class="value middle game">68,4</text>
+<text x="557.129" y="366" class="value middle review">80,6</text>
+<text x="881" y="345" class="gap middle">+12,1</text>
+<line x1="72" y1="370" x2="1131" y2="370" class="rule"/>
+<text x="72" y="404" class="band">£5 a &lt; £15</text>
+<text x="1011" y="404" class="count end">9.249</text>
+<text x="1131" y="404" class="count end">10.962.994</text>
+<line x1="487.615" y1="392" x2="645.831" y2="406" class="range"/>
+<circle cx="487.615" cy="392" r="5.5" class="game marker"/>
+<path d="M 645.831 399 l 7 7 -7 7 -7 -7 Z" class="review marker"/>
+<text x="487.615" y="382" class="value middle game">74,9</text>
+<text x="645.831" y="425" class="value middle review">87,8</text>
+<text x="881" y="404" class="gap middle">+12,9</text>
+<line x1="72" y1="429" x2="1131" y2="429" class="rule"/>
+<text x="72" y="463" class="band">£15 a &lt; £30</text>
+<text x="1011" y="463" class="count end">1.657</text>
+<text x="1131" y="463" class="count end">7.644.273</text>
+<line x1="494.756" y1="451" x2="531.319" y2="465" class="range"/>
+<circle cx="494.756" cy="451" r="5.5" class="game marker"/>
+<path d="M 531.319 458 l 7 7 -7 7 -7 -7 Z" class="review marker"/>
+<text x="494.756" y="441" class="value middle game">75,5</text>
+<text x="531.319" y="484" class="value middle review">78,5</text>
+<text x="881" y="463" class="gap middle">+3,0</text>
+<line x1="72" y1="488" x2="1131" y2="488" class="rule"/>
+<text x="72" y="522" class="band">£30 ou mais</text>
+<text x="1011" y="522" class="count end">323</text>
+<text x="1131" y="522" class="count end">2.366.149</text>
+<line x1="451.185" y1="510" x2="453.403" y2="524" class="range"/>
+<circle cx="451.185" cy="510" r="5.5" class="game marker"/>
+<path d="M 453.403 517 l 7 7 -7 7 -7 -7 Z" class="review marker"/>
+<text x="451.185" y="500" class="value middle game">71,9</text>
+<text x="453.403" y="543" class="value middle review">72,1</text>
+<text x="881" y="522" class="gap middle">+0,2</text>
+<line x1="72" y1="547" x2="1131" y2="547" class="rule"/>
+<text x="48" y="631" class="note">Dif. = taxa por avaliação − taxa por jogo, em pontos percentuais. A faixa sombreada tem a maior diferença em valor absoluto.</text>
+<text x="48" y="657" class="note">Fonte: Steam Store Games (Nik Davis; Steam e SteamSpy). Valores em GBP. 0 jogos sem avaliações excluídos.</text>
+</svg>
